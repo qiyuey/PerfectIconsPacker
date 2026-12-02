@@ -69,6 +69,8 @@ object RepoPaths {
             "com.coolapk.market.view.main.MainActivity" to "coolapk",
             "cn.ninebot.ninebot" to "ninebot",
             "cn.ninebot.ninebot.mainshell.SplashActivity" to "ninebot",
+            "com.google.android.apps.maps" to "maps",
+            "com.google.android.maps.MapsActivity" to "maps",
             "com.github.android" to "github",
             "com.github.android.main.MainActivity" to "github",
             "com.binance.dev" to "binance",

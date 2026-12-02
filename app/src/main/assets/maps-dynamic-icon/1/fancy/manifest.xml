@@ -1,0 +1,260 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Icon version="1" frameRate="60" width="365" height="365" screenWidth="1080" resDensity="480">
+    <ExternalCommands>
+        <Trigger action="init,present,back_home_cancel">
+            <AnimationCommand target="pin" command="play(680,680)" />
+            <AnimationCommand target="ripple" command="play(680,680)" />
+            <AnimationCommand target="color01" command="play(680,680)" />
+            <AnimationCommand target="color02" command="play(680,680)" />
+            <AnimationCommand target="color04" command="play(680,680)" />
+            <AnimationCommand target="color05" command="play(680,680)" />
+            <AnimationCommand target="color06" command="play(680,680)" />
+            <AnimationCommand target="color08" command="play(680,680)" />
+            <AnimationCommand target="color09" command="play(680,680)" />
+            <AnimationCommand target="color10" command="play(680,680)" />
+            <AnimationCommand target="color11" command="play(680,680)" />
+            <AnimationCommand target="color12" command="play(680,680)" />
+            <AnimationCommand target="color14" command="play(680,680)" />
+            <AnimationCommand target="color15" command="play(680,680)" />
+            <AnimationCommand target="color16" command="play(680,680)" />
+            <AnimationCommand target="color18" command="play(680,680)" />
+            <AnimationCommand target="color19" command="play(680,680)" />
+        </Trigger>
+        <Trigger action="back_home_start">
+            <AnimationCommand target="pin" command="play(0,0)" />
+            <AnimationCommand target="ripple" command="play(0,0)" />
+            <AnimationCommand target="color01" command="play(0,0)" />
+            <AnimationCommand target="color02" command="play(0,0)" />
+            <AnimationCommand target="color04" command="play(0,0)" />
+            <AnimationCommand target="color05" command="play(0,0)" />
+            <AnimationCommand target="color06" command="play(0,0)" />
+            <AnimationCommand target="color08" command="play(0,0)" />
+            <AnimationCommand target="color09" command="play(0,0)" />
+            <AnimationCommand target="color10" command="play(0,0)" />
+            <AnimationCommand target="color11" command="play(0,0)" />
+            <AnimationCommand target="color12" command="play(0,0)" />
+            <AnimationCommand target="color14" command="play(0,0)" />
+            <AnimationCommand target="color15" command="play(0,0)" />
+            <AnimationCommand target="color16" command="play(0,0)" />
+            <AnimationCommand target="color18" command="play(0,0)" />
+            <AnimationCommand target="color19" command="play(0,0)" />
+        </Trigger>
+        <Trigger action="back_home_finish">
+            <AnimationCommand target="pin" command="play" />
+            <AnimationCommand target="ripple" command="play" />
+            <AnimationCommand target="color01" command="play" />
+            <AnimationCommand target="color02" command="play" />
+            <AnimationCommand target="color04" command="play" />
+            <AnimationCommand target="color05" command="play" />
+            <AnimationCommand target="color06" command="play" />
+            <AnimationCommand target="color08" command="play" />
+            <AnimationCommand target="color09" command="play" />
+            <AnimationCommand target="color10" command="play" />
+            <AnimationCommand target="color11" command="play" />
+            <AnimationCommand target="color12" command="play" />
+            <AnimationCommand target="color14" command="play" />
+            <AnimationCommand target="color15" command="play" />
+            <AnimationCommand target="color16" command="play" />
+            <AnimationCommand target="color18" command="play" />
+            <AnimationCommand target="color19" command="play" />
+        </Trigger>
+    </ExternalCommands>
+    <Image name="ripple" src="ripple.png" pivotX="182" pivotY="274">
+        <ScaleAnimation loop="false" initPause="true">
+            <Item time="0" value="0.24" />
+            <Item time="190" value="0.24" />
+            <Item time="230" value="0.46" />
+            <Item time="300" value="0.75" />
+            <Item time="390" value="1.04" />
+            <Item time="480" value="1.21" />
+            <Item time="545" value="1.26" />
+        </ScaleAnimation>
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="194" a="0" />
+            <Alpha time="227" a="195" />
+            <Alpha time="292" a="174" />
+            <Alpha time="379" a="102" />
+            <Alpha time="475" a="19" />
+            <Alpha time="545" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Group name="pin">
+        <PositionAnimation loop="false" initPause="true">
+            <Item time="0" x="0" y="-58" />
+            <Item time="49" x="0" y="-58" />
+            <Item time="64" x="0" y="-57.56" />
+            <Item time="78" x="0" y="-56.25" />
+            <Item time="93" x="0" y="-54.06" />
+            <Item time="108" x="0" y="-51" />
+            <Item time="123" x="0" y="-47.06" />
+            <Item time="138" x="0" y="-42.25" />
+            <Item time="153" x="0" y="-36.56" />
+            <Item time="168" x="0" y="-30" />
+            <Item time="183" x="0" y="-22.56" />
+            <Item time="198" x="0" y="-14.25" />
+            <Item time="213" x="0" y="-5.062" />
+            <Item time="228" x="0" y="5" />
+            <Item time="243" x="0" y="2" />
+            <Item time="271" x="0" y="-11" />
+            <Item time="291" x="0" y="-12" />
+            <Item time="314" x="0" y="-8" />
+            <Item time="350" x="0" y="0" />
+            <Item time="376" x="0" y="2" />
+            <Item time="412" x="0" y="0" />
+            <Item time="455" x="0" y="0" />
+            <Item time="680" x="0" y="0" />
+        </PositionAnimation>
+        <Image src="pin.png" />
+        <Image name="color01" src="pin-spin-01.png" x="90" y="90">
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="245" a="0" />
+                <Alpha time="246" a="255" />
+                <Alpha time="272" a="255" />
+                <Alpha time="273" a="0" />
+                <Alpha time="680" a="0" />
+            </AlphaAnimation>
+        </Image>
+        <Image name="color02" src="pin-spin-02.png" x="90" y="90">
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="272" a="0" />
+                <Alpha time="273" a="255" />
+                <Alpha time="300" a="255" />
+                <Alpha time="301" a="0" />
+                <Alpha time="680" a="0" />
+            </AlphaAnimation>
+        </Image>
+        <Image name="color04" src="pin-spin-04.png" x="90" y="90">
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="300" a="0" />
+                <Alpha time="301" a="255" />
+                <Alpha time="328" a="255" />
+                <Alpha time="329" a="0" />
+                <Alpha time="680" a="0" />
+            </AlphaAnimation>
+        </Image>
+        <Image name="color05" src="pin-spin-05.png" x="90" y="90">
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="328" a="0" />
+                <Alpha time="329" a="255" />
+                <Alpha time="355" a="255" />
+                <Alpha time="356" a="0" />
+                <Alpha time="680" a="0" />
+            </AlphaAnimation>
+        </Image>
+        <Image name="color06" src="pin-spin-06.png" x="90" y="90">
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="355" a="0" />
+                <Alpha time="356" a="255" />
+                <Alpha time="383" a="255" />
+                <Alpha time="384" a="0" />
+                <Alpha time="680" a="0" />
+            </AlphaAnimation>
+        </Image>
+        <Image name="color08" src="pin-spin-08.png" x="90" y="90">
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="383" a="0" />
+                <Alpha time="384" a="255" />
+                <Alpha time="411" a="255" />
+                <Alpha time="412" a="0" />
+                <Alpha time="680" a="0" />
+            </AlphaAnimation>
+        </Image>
+        <Image name="color09" src="pin-spin-09.png" x="90" y="90">
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="411" a="0" />
+                <Alpha time="412" a="255" />
+                <Alpha time="438" a="255" />
+                <Alpha time="439" a="0" />
+                <Alpha time="680" a="0" />
+            </AlphaAnimation>
+        </Image>
+        <Image name="color10" src="pin-spin-10.png" x="90" y="90">
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="438" a="0" />
+                <Alpha time="439" a="255" />
+                <Alpha time="466" a="255" />
+                <Alpha time="467" a="0" />
+                <Alpha time="680" a="0" />
+            </AlphaAnimation>
+        </Image>
+        <Image name="color11" src="pin-spin-11.png" x="90" y="90">
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="466" a="0" />
+                <Alpha time="467" a="255" />
+                <Alpha time="493" a="255" />
+                <Alpha time="494" a="0" />
+                <Alpha time="680" a="0" />
+            </AlphaAnimation>
+        </Image>
+        <Image name="color12" src="pin-spin-12.png" x="90" y="90">
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="493" a="0" />
+                <Alpha time="494" a="255" />
+                <Alpha time="521" a="255" />
+                <Alpha time="522" a="0" />
+                <Alpha time="680" a="0" />
+            </AlphaAnimation>
+        </Image>
+        <Image name="color14" src="pin-spin-14.png" x="90" y="90">
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="521" a="0" />
+                <Alpha time="522" a="255" />
+                <Alpha time="549" a="255" />
+                <Alpha time="550" a="0" />
+                <Alpha time="680" a="0" />
+            </AlphaAnimation>
+        </Image>
+        <Image name="color15" src="pin-spin-15.png" x="90" y="90">
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="549" a="0" />
+                <Alpha time="550" a="255" />
+                <Alpha time="576" a="255" />
+                <Alpha time="577" a="0" />
+                <Alpha time="680" a="0" />
+            </AlphaAnimation>
+        </Image>
+        <Image name="color16" src="pin-spin-16.png" x="90" y="90">
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="576" a="0" />
+                <Alpha time="577" a="255" />
+                <Alpha time="604" a="255" />
+                <Alpha time="605" a="0" />
+                <Alpha time="680" a="0" />
+            </AlphaAnimation>
+        </Image>
+        <Image name="color18" src="pin-spin-18.png" x="90" y="90">
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="604" a="0" />
+                <Alpha time="605" a="255" />
+                <Alpha time="632" a="255" />
+                <Alpha time="633" a="0" />
+                <Alpha time="680" a="0" />
+            </AlphaAnimation>
+        </Image>
+        <Image name="color19" src="pin-spin-19.png" x="90" y="90">
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="632" a="0" />
+                <Alpha time="633" a="255" />
+                <Alpha time="659" a="255" />
+                <Alpha time="660" a="0" />
+                <Alpha time="680" a="0" />
+            </AlphaAnimation>
+        </Image>
+    </Group>
+</Icon>
