@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <lint>
+    <!-- Release notices for pinned versions must not change the result of
+         linting the same commit. Review upgrades in dedicated changes. -->
+    <issue id="AndroidGradlePluginVersion,GradleDependency">
+        <ignore path="**/gradle/libs.versions.toml" />
+    </issue>
+    <issue id="GradleVersion">
+        <ignore path="**/gradle/wrapper/gradle-wrapper.properties" />
+    </issue>
+
     <!-- JGit ships NoCheckX509TrustManager for its optional sslVerify=false mode.
          Every app transport installs VerifiedHttpsConnectionFactory, whose session rejects
          that mode before JGit can configure it. Keep this dependency-only exception narrow;

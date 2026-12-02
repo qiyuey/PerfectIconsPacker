@@ -16,6 +16,8 @@
 
 FlClash RS（com.follow.clash.rs）使用该 APK 的粉紫渐变前景、柔光阴影与底板。返回桌面时两条色带按视觉面积配重，沿相反方向同步合拢；上条绕自身视觉中心摆转 28°，圆点固定作为锚点，在 620 ms 回到原图。共用进度曲线使位移相互抵消，离线逐帧前景重心漂移小于 1 个画布像素；静止前景尺寸和中心保持不变。静止前景与动画三层终态由同一素材合成，同时覆盖新包名与实际 com.follow.clash.MainActivity 入口。
 
+NinebotDash 覆盖 `top.qiyuey.ninebot` 和 `top.qiyuey.ninebot.ui.MainActivity`。返回桌面时，深蓝表盘上的刻度从左向右依次扫亮至橙色区，底部投屏信号随后亮起，620 ms 内恢复静止图。
+
 Google Maps 覆盖 `com.google.android.apps.maps` 和 `com.google.android.maps.MapsActivity`，使用原版白底和彩色定位针。返回桌面时定位针落位并轻弹，针尖下方的蓝色定位波纹向外扩散。落地后，原图渐变围绕针头中心顺时针旋转一圈，定位针轮廓保持固定，颜色旋转约 440 ms，680 ms 内恢复原始配色。
 
 ## Liquid Glass 导航

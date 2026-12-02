@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Icon version="1" frameRate="60" width="365" height="365" screenWidth="1080" resDensity="480">
+    <ExternalCommands>
+        <Trigger action="init,present,back_home_cancel">
+            <AnimationCommand target="arc00" command="play(620,620)" />
+            <AnimationCommand target="arc01" command="play(620,620)" />
+            <AnimationCommand target="arc02" command="play(620,620)" />
+            <AnimationCommand target="arc03" command="play(620,620)" />
+            <AnimationCommand target="arc04" command="play(620,620)" />
+            <AnimationCommand target="arc05" command="play(620,620)" />
+            <AnimationCommand target="arc06" command="play(620,620)" />
+            <AnimationCommand target="arc07" command="play(620,620)" />
+            <AnimationCommand target="arc08" command="play(620,620)" />
+            <AnimationCommand target="arc09" command="play(620,620)" />
+            <AnimationCommand target="arc10" command="play(620,620)" />
+            <AnimationCommand target="arc11" command="play(620,620)" />
+            <AnimationCommand target="arc12" command="play(620,620)" />
+            <AnimationCommand target="arc13" command="play(620,620)" />
+            <AnimationCommand target="arc14" command="play(620,620)" />
+            <AnimationCommand target="arc15" command="play(620,620)" />
+            <AnimationCommand target="arc16" command="play(620,620)" />
+            <AnimationCommand target="arc17" command="play(620,620)" />
+            <AnimationCommand target="arc18" command="play(620,620)" />
+            <AnimationCommand target="signal1" command="play(620,620)" />
+            <AnimationCommand target="signal2" command="play(620,620)" />
+            <AnimationCommand target="signal3" command="play(620,620)" />
+        </Trigger>
+        <Trigger action="back_home_start">
+            <AnimationCommand target="arc00" command="play(0,0)" />
+            <AnimationCommand target="arc01" command="play(0,0)" />
+            <AnimationCommand target="arc02" command="play(0,0)" />
+            <AnimationCommand target="arc03" command="play(0,0)" />
+            <AnimationCommand target="arc04" command="play(0,0)" />
+            <AnimationCommand target="arc05" command="play(0,0)" />
+            <AnimationCommand target="arc06" command="play(0,0)" />
+            <AnimationCommand target="arc07" command="play(0,0)" />
+            <AnimationCommand target="arc08" command="play(0,0)" />
+            <AnimationCommand target="arc09" command="play(0,0)" />
+            <AnimationCommand target="arc10" command="play(0,0)" />
+            <AnimationCommand target="arc11" command="play(0,0)" />
+            <AnimationCommand target="arc12" command="play(0,0)" />
+            <AnimationCommand target="arc13" command="play(0,0)" />
+            <AnimationCommand target="arc14" command="play(0,0)" />
+            <AnimationCommand target="arc15" command="play(0,0)" />
+            <AnimationCommand target="arc16" command="play(0,0)" />
+            <AnimationCommand target="arc17" command="play(0,0)" />
+            <AnimationCommand target="arc18" command="play(0,0)" />
+            <AnimationCommand target="signal1" command="play(0,0)" />
+            <AnimationCommand target="signal2" command="play(0,0)" />
+            <AnimationCommand target="signal3" command="play(0,0)" />
+        </Trigger>
+        <Trigger action="back_home_finish">
+            <AnimationCommand target="arc00" command="play" />
+            <AnimationCommand target="arc01" command="play" />
+            <AnimationCommand target="arc02" command="play" />
+            <AnimationCommand target="arc03" command="play" />
+            <AnimationCommand target="arc04" command="play" />
+            <AnimationCommand target="arc05" command="play" />
+            <AnimationCommand target="arc06" command="play" />
+            <AnimationCommand target="arc07" command="play" />
+            <AnimationCommand target="arc08" command="play" />
+            <AnimationCommand target="arc09" command="play" />
+            <AnimationCommand target="arc10" command="play" />
+            <AnimationCommand target="arc11" command="play" />
+            <AnimationCommand target="arc12" command="play" />
+            <AnimationCommand target="arc13" command="play" />
+            <AnimationCommand target="arc14" command="play" />
+            <AnimationCommand target="arc15" command="play" />
+            <AnimationCommand target="arc16" command="play" />
+            <AnimationCommand target="arc17" command="play" />
+            <AnimationCommand target="arc18" command="play" />
+            <AnimationCommand target="signal1" command="play" />
+            <AnimationCommand target="signal2" command="play" />
+            <AnimationCommand target="signal3" command="play" />
+        </Trigger>
+    </ExternalCommands>
+    <Image src="dial.png" />
+    <Image name="arc00" src="arc00.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="55" a="0" />
+            <Alpha time="92" a="255" />
+            <Alpha time="118" a="220" />
+            <Alpha time="212" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc01" src="arc01.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="76" a="0" />
+            <Alpha time="113" a="255" />
+            <Alpha time="139" a="220" />
+            <Alpha time="233" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc02" src="arc02.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="97" a="0" />
+            <Alpha time="134" a="255" />
+            <Alpha time="160" a="220" />
+            <Alpha time="254" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc03" src="arc03.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="118" a="0" />
+            <Alpha time="155" a="255" />
+            <Alpha time="181" a="220" />
+            <Alpha time="275" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc04" src="arc04.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="139" a="0" />
+            <Alpha time="176" a="255" />
+            <Alpha time="202" a="220" />
+            <Alpha time="296" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc05" src="arc05.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="160" a="0" />
+            <Alpha time="197" a="255" />
+            <Alpha time="223" a="220" />
+            <Alpha time="317" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc06" src="arc06.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="181" a="0" />
+            <Alpha time="218" a="255" />
+            <Alpha time="244" a="220" />
+            <Alpha time="338" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc07" src="arc07.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="202" a="0" />
+            <Alpha time="239" a="255" />
+            <Alpha time="265" a="220" />
+            <Alpha time="359" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc08" src="arc08.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="223" a="0" />
+            <Alpha time="260" a="255" />
+            <Alpha time="286" a="220" />
+            <Alpha time="380" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc09" src="arc09.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="244" a="0" />
+            <Alpha time="281" a="255" />
+            <Alpha time="307" a="220" />
+            <Alpha time="401" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc10" src="arc10.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="265" a="0" />
+            <Alpha time="302" a="255" />
+            <Alpha time="328" a="220" />
+            <Alpha time="422" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc11" src="arc11.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="286" a="0" />
+            <Alpha time="323" a="255" />
+            <Alpha time="349" a="220" />
+            <Alpha time="443" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc12" src="arc12.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="307" a="0" />
+            <Alpha time="344" a="255" />
+            <Alpha time="370" a="220" />
+            <Alpha time="464" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc13" src="arc13.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="328" a="0" />
+            <Alpha time="365" a="255" />
+            <Alpha time="391" a="220" />
+            <Alpha time="485" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc14" src="arc14.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="349" a="0" />
+            <Alpha time="386" a="255" />
+            <Alpha time="412" a="220" />
+            <Alpha time="506" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc15" src="arc15.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="370" a="0" />
+            <Alpha time="407" a="255" />
+            <Alpha time="433" a="220" />
+            <Alpha time="527" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc16" src="arc16.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="391" a="0" />
+            <Alpha time="428" a="255" />
+            <Alpha time="454" a="220" />
+            <Alpha time="548" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc17" src="arc17.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="412" a="0" />
+            <Alpha time="449" a="255" />
+            <Alpha time="475" a="220" />
+            <Alpha time="569" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="arc18" src="arc18.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="433" a="0" />
+            <Alpha time="470" a="255" />
+            <Alpha time="496" a="220" />
+            <Alpha time="572" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="signal1" src="signal1.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="365" a="0" />
+            <Alpha time="400" a="230" />
+            <Alpha time="431" a="177" />
+            <Alpha time="605" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="signal2" src="signal2.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="404" a="0" />
+            <Alpha time="439" a="230" />
+            <Alpha time="470" a="177" />
+            <Alpha time="605" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="signal3" src="signal3.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="443" a="0" />
+            <Alpha time="478" a="230" />
+            <Alpha time="509" a="177" />
+            <Alpha time="605" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+</Icon>
