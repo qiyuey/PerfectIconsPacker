@@ -1,0 +1,312 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Icon version="1" frameRate="120" width="324" height="324" screenWidth="1080" resDensity="480">
+    <ExternalCommands>
+        <Trigger action="init,present,back_home_cancel">
+            <AnimationCommand target="blue" command="play(635,635)" />
+            <AnimationCommand target="green" command="play(635,635)" />
+            <AnimationCommand target="red" command="play(635,635)" />
+            <AnimationCommand target="yellow" command="play(635,635)" />
+            <AnimationCommand target="complete" command="play(635,635)" />
+            <AnimationCommand target="sheen" command="play(635,635)" />
+        </Trigger>
+        <Trigger action="back_home_start">
+            <AnimationCommand target="blue" command="play(0,0)" />
+            <AnimationCommand target="green" command="play(0,0)" />
+            <AnimationCommand target="red" command="play(0,0)" />
+            <AnimationCommand target="yellow" command="play(0,0)" />
+            <AnimationCommand target="complete" command="play(0,0)" />
+            <AnimationCommand target="sheen" command="play(0,0)" />
+        </Trigger>
+        <Trigger action="back_home_finish">
+            <AnimationCommand target="blue" command="play" />
+            <AnimationCommand target="green" command="play" />
+            <AnimationCommand target="red" command="play" />
+            <AnimationCommand target="yellow" command="play" />
+            <AnimationCommand target="complete" command="play" />
+            <AnimationCommand target="sheen" command="play" />
+        </Trigger>
+    </ExternalCommands>
+    <Image name="blue" src="blue.png" pivotX="166" pivotY="162">
+        <PositionAnimation loop="false" initPause="true">
+            <Item time="0" x="-22" y="1" />
+            <Item time="55" x="-22" y="1" />
+            <Item time="79" x="-21.6699" y="0.985" />
+            <Item time="103" x="-20.6995" y="0.9409" />
+            <Item time="127" x="-19.1469" y="0.8703" />
+            <Item time="151" x="-17.1054" y="0.7775" />
+            <Item time="175" x="-14.6975" y="0.6681" />
+            <Item time="199" x="-12.0677" y="0.5485" />
+            <Item time="223" x="-9.3738" y="0.4261" />
+            <Item time="247" x="-6.7775" y="0.3081" />
+            <Item time="271" x="-4.4346" y="0.2016" />
+            <Item time="295" x="-2.4857" y="0.113" />
+            <Item time="319" x="-1.0479" y="0.0476" />
+            <Item time="343" x="-0.2073" y="0.0094" />
+            <Item time="362" x="0" y="0" />
+            <Item time="635" x="0" y="0" />
+        </PositionAnimation>
+        <RotationAnimation loop="false" initPause="true">
+            <Item time="0" value="-22" />
+            <Item time="55" value="-22" />
+            <Item time="79" value="-21.6699" />
+            <Item time="103" value="-20.6995" />
+            <Item time="127" value="-19.1469" />
+            <Item time="151" value="-17.1054" />
+            <Item time="175" value="-14.6975" />
+            <Item time="199" value="-12.0677" />
+            <Item time="223" value="-9.3738" />
+            <Item time="247" value="-6.7775" />
+            <Item time="271" value="-4.4346" />
+            <Item time="295" value="-2.4857" />
+            <Item time="319" value="-1.0479" />
+            <Item time="343" value="-0.2073" />
+            <Item time="362" value="0" />
+            <Item time="635" value="0" />
+        </RotationAnimation>
+        <ScaleAnimation loop="false" initPause="true">
+            <Item time="0" value="0.86" />
+            <Item time="55" value="0.86" />
+            <Item time="79" value="0.8621" />
+            <Item time="103" value="0.8683" />
+            <Item time="127" value="0.8782" />
+            <Item time="151" value="0.8911" />
+            <Item time="175" value="0.9065" />
+            <Item time="199" value="0.9232" />
+            <Item time="223" value="0.9403" />
+            <Item time="247" value="0.9569" />
+            <Item time="271" value="0.9718" />
+            <Item time="295" value="0.9842" />
+            <Item time="319" value="0.9933" />
+            <Item time="343" value="0.9987" />
+            <Item time="362" value="1" />
+            <Item time="635" value="1" />
+        </ScaleAnimation>
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="255" />
+            <Alpha time="472" a="255" />
+            <Alpha time="480" a="0" />
+            <Alpha time="635" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="green" src="green.png" pivotX="166" pivotY="162">
+        <PositionAnimation loop="false" initPause="true">
+            <Item time="0" x="-22" y="-25" />
+            <Item time="75" x="-22" y="-25" />
+            <Item time="99" x="-21.6942" y="-24.6525" />
+            <Item time="123" x="-20.7937" y="-23.6292" />
+            <Item time="147" x="-19.3486" y="-21.9871" />
+            <Item time="171" x="-17.4393" y="-19.8174" />
+            <Item time="195" x="-15.172" y="-17.2409" />
+            <Item time="219" x="-12.6726" y="-14.4007" />
+            <Item time="243" x="-10.0803" y="-11.4548" />
+            <Item time="267" x="-7.5391" y="-8.5671" />
+            <Item time="291" x="-5.1903" y="-5.8981" />
+            <Item time="315" x="-3.1646" y="-3.5961" />
+            <Item time="339" x="-1.5746" y="-1.7893" />
+            <Item time="363" x="-0.5087" y="-0.578" />
+            <Item time="387" x="-0.0261" y="-0.0297" />
+            <Item time="394" x="0" y="0" />
+            <Item time="635" x="0" y="0" />
+        </PositionAnimation>
+        <RotationAnimation loop="false" initPause="true">
+            <Item time="0" value="-31" />
+            <Item time="75" value="-31" />
+            <Item time="99" value="-30.5691" />
+            <Item time="123" value="-29.3002" />
+            <Item time="147" value="-27.264" />
+            <Item time="171" value="-24.5736" />
+            <Item time="195" value="-21.3787" />
+            <Item time="219" value="-17.8569" />
+            <Item time="243" value="-14.204" />
+            <Item time="267" value="-10.6232" />
+            <Item time="291" value="-7.3136" />
+            <Item time="315" value="-4.4592" />
+            <Item time="339" value="-2.2187" />
+            <Item time="363" value="-0.7167" />
+            <Item time="387" value="-0.0368" />
+            <Item time="394" value="0" />
+            <Item time="635" value="0" />
+        </RotationAnimation>
+        <ScaleAnimation loop="false" initPause="true">
+            <Item time="0" value="0.88" />
+            <Item time="75" value="0.88" />
+            <Item time="99" value="0.8817" />
+            <Item time="123" value="0.8866" />
+            <Item time="147" value="0.8945" />
+            <Item time="171" value="0.9049" />
+            <Item time="195" value="0.9172" />
+            <Item time="219" value="0.9309" />
+            <Item time="243" value="0.945" />
+            <Item time="267" value="0.9589" />
+            <Item time="291" value="0.9717" />
+            <Item time="315" value="0.9827" />
+            <Item time="339" value="0.9914" />
+            <Item time="363" value="0.9972" />
+            <Item time="387" value="0.9999" />
+            <Item time="394" value="1" />
+            <Item time="635" value="1" />
+        </ScaleAnimation>
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="255" />
+            <Alpha time="472" a="255" />
+            <Alpha time="480" a="0" />
+            <Alpha time="635" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="red" src="red.png" pivotX="166" pivotY="162">
+        <PositionAnimation loop="false" initPause="true">
+            <Item time="0" x="-18" y="28" />
+            <Item time="98" x="-18" y="28" />
+            <Item time="122" x="-17.7574" y="27.6226" />
+            <Item time="146" x="-17.0427" y="26.5109" />
+            <Item time="170" x="-15.8944" y="24.7246" />
+            <Item time="194" x="-14.3744" y="22.3602" />
+            <Item time="218" x="-12.5647" y="19.5451" />
+            <Item time="242" x="-10.5628" y="16.4311" />
+            <Item time="266" x="-8.4767" y="13.186" />
+            <Item time="290" x="-6.4188" y="9.9848" />
+            <Item time="314" x="-4.5" y="7" />
+            <Item time="338" x="-2.8238" y="4.3926" />
+            <Item time="362" x="-1.4806" y="2.3032" />
+            <Item time="386" x="-0.5428" y="0.8443" />
+            <Item time="410" x="-0.0609" y="0.0947" />
+            <Item time="422" x="0" y="0" />
+            <Item time="635" x="0" y="0" />
+        </PositionAnimation>
+        <RotationAnimation loop="false" initPause="true">
+            <Item time="0" value="31" />
+            <Item time="98" value="31" />
+            <Item time="122" value="30.5822" />
+            <Item time="146" value="29.3513" />
+            <Item time="170" value="27.3737" />
+            <Item time="194" value="24.756" />
+            <Item time="218" value="21.6392" />
+            <Item time="242" value="18.1915" />
+            <Item time="266" value="14.5988" />
+            <Item time="290" value="11.0545" />
+            <Item time="314" value="7.75" />
+            <Item time="338" value="4.8633" />
+            <Item time="362" value="2.5499" />
+            <Item time="386" value="0.9348" />
+            <Item time="410" value="0.1048" />
+            <Item time="422" value="0" />
+            <Item time="635" value="0" />
+        </RotationAnimation>
+        <ScaleAnimation loop="false" initPause="true">
+            <Item time="0" value="0.88" />
+            <Item time="98" value="0.88" />
+            <Item time="122" value="0.8816" />
+            <Item time="146" value="0.8864" />
+            <Item time="170" value="0.894" />
+            <Item time="194" value="0.9042" />
+            <Item time="218" value="0.9162" />
+            <Item time="242" value="0.9296" />
+            <Item time="266" value="0.9435" />
+            <Item time="290" value="0.9572" />
+            <Item time="314" value="0.97" />
+            <Item time="338" value="0.9812" />
+            <Item time="362" value="0.9901" />
+            <Item time="386" value="0.9964" />
+            <Item time="410" value="0.9996" />
+            <Item time="422" value="1" />
+            <Item time="635" value="1" />
+        </ScaleAnimation>
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="255" />
+            <Alpha time="472" a="255" />
+            <Alpha time="480" a="0" />
+            <Alpha time="635" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="yellow" src="yellow.png" pivotX="166" pivotY="162">
+        <PositionAnimation loop="false" initPause="true">
+            <Item time="0" x="33" y="-2" />
+            <Item time="121" x="33" y="-2" />
+            <Item time="145" x="32.5789" y="-1.9745" />
+            <Item time="169" x="31.3369" y="-1.8992" />
+            <Item time="193" x="29.3376" y="-1.778" />
+            <Item time="217" x="26.6829" y="-1.6171" />
+            <Item time="241" x="23.5085" y="-1.4248" />
+            <Item time="265" x="19.9762" y="-1.2107" />
+            <Item time="289" x="16.2665" y="-0.9858" />
+            <Item time="313" x="12.5687" y="-0.7617" />
+            <Item time="337" x="9.0716" y="-0.5498" />
+            <Item time="361" x="5.9537" y="-0.3608" />
+            <Item time="385" x="3.3742" y="-0.2045" />
+            <Item time="409" x="1.4647" y="-0.0888" />
+            <Item time="433" x="0.3228" y="-0.0196" />
+            <Item time="454" x="0" y="0" />
+            <Item time="635" x="0" y="0" />
+        </PositionAnimation>
+        <RotationAnimation loop="false" initPause="true">
+            <Item time="0" value="13" />
+            <Item time="121" value="13" />
+            <Item time="145" value="12.8341" />
+            <Item time="169" value="12.3448" />
+            <Item time="193" value="11.5572" />
+            <Item time="217" value="10.5115" />
+            <Item time="241" value="9.2609" />
+            <Item time="265" value="7.8694" />
+            <Item time="289" value="6.408" />
+            <Item time="313" value="4.9513" />
+            <Item time="337" value="3.5737" />
+            <Item time="361" value="2.3454" />
+            <Item time="385" value="1.3292" />
+            <Item time="409" value="0.577" />
+            <Item time="433" value="0.1271" />
+            <Item time="454" value="0" />
+            <Item time="635" value="0" />
+        </RotationAnimation>
+        <ScaleAnimation loop="false" initPause="true">
+            <Item time="0" value="0.78" />
+            <Item time="121" value="0.78" />
+            <Item time="145" value="0.7828" />
+            <Item time="169" value="0.7911" />
+            <Item time="193" value="0.8044" />
+            <Item time="217" value="0.8221" />
+            <Item time="241" value="0.8433" />
+            <Item time="265" value="0.8668" />
+            <Item time="289" value="0.8916" />
+            <Item time="313" value="0.9162" />
+            <Item time="337" value="0.9395" />
+            <Item time="361" value="0.9603" />
+            <Item time="385" value="0.9775" />
+            <Item time="409" value="0.9902" />
+            <Item time="433" value="0.9978" />
+            <Item time="454" value="1" />
+            <Item time="635" value="1" />
+        </ScaleAnimation>
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="255" />
+            <Alpha time="472" a="255" />
+            <Alpha time="480" a="0" />
+            <Alpha time="635" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Group w="324" h="324" layered="true">
+        <Image name="complete" src="mark.png">
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="454" a="0" />
+                <Alpha time="471" a="255" />
+                <Alpha time="635" a="255" />
+            </AlphaAnimation>
+        </Image>
+        <Image name="sheen" src="glint.png" xfermode="src_atop">
+            <PositionAnimation loop="false" initPause="true">
+                <Item time="0" x="-48" y="0" />
+                <Item time="460" x="-48" y="0" />
+                <Item time="603" x="102" y="0" />
+                <Item time="635" x="102" y="0" />
+            </PositionAnimation>
+            <AlphaAnimation loop="false" initPause="true">
+                <Alpha time="0" a="0" />
+                <Alpha time="462" a="0" />
+                <Alpha time="497" a="75" />
+                <Alpha time="547" a="63" />
+                <Alpha time="604" a="0" />
+                <Alpha time="635" a="0" />
+            </AlphaAnimation>
+        </Image>
+    </Group>
+</Icon>

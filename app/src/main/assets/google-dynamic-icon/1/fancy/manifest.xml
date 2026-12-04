@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Icon version="1" frameRate="60" width="365" height="365" screenWidth="1080" resDensity="480">
+    <ExternalCommands>
+        <Trigger action="init,present,back_home_cancel">
+            <AnimationCommand target="mark" command="play(620,620)" />
+        </Trigger>
+        <Trigger action="back_home_start">
+            <AnimationCommand target="mark" command="play(0,0)" />
+        </Trigger>
+        <Trigger action="back_home_finish">
+            <AnimationCommand target="mark" command="play" />
+        </Trigger>
+    </ExternalCommands>
+    <Image name="mark" src="mark.png" pivotX="182.0" pivotY="182.0">
+        <RotationAnimation loop="false" initPause="true">
+            <Item time="0" value="-95" />
+            <Item time="90" value="-79" />
+            <Item time="220" value="-37" />
+            <Item time="335" value="5" />
+            <Item time="465" value="0" />
+            <Item time="620" value="0" />
+        </RotationAnimation>
+        <ScaleAnimation loop="false" initPause="true">
+            <Item time="0" value="0.87" />
+            <Item time="110" value="0.93" />
+            <Item time="290" value="1.05" />
+            <Item time="475" value="1" />
+            <Item time="620" value="1" />
+        </ScaleAnimation>
+    </Image>
+</Icon>

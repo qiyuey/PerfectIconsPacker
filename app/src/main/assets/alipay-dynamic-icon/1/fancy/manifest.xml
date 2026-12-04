@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Icon version="1" frameRate="60" width="365" height="365" screenWidth="1080" resDensity="480">
+    <ExternalCommands>
+        <Trigger action="init,present,back_home_cancel">
+            <AnimationCommand target="mark" command="play(645,645)" />
+            <AnimationCommand target="written-base" command="play(645,645)" />
+            <AnimationCommand target="finished" command="play(645,645)" />
+        </Trigger>
+        <Trigger action="back_home_start">
+            <AnimationCommand target="mark" command="play(0,0)" />
+            <AnimationCommand target="written-base" command="play(0,0)" />
+            <AnimationCommand target="finished" command="play(0,0)" />
+        </Trigger>
+        <Trigger action="back_home_finish">
+            <AnimationCommand target="mark" command="play" />
+            <AnimationCommand target="written-base" command="play" />
+            <AnimationCommand target="finished" command="play" />
+        </Trigger>
+    </ExternalCommands>
+    <Image name="written-base" src="first-three.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="450" a="0" />
+            <Alpha time="453" a="255" />
+            <Alpha time="569" a="255" />
+            <Alpha time="570" a="0" />
+            <Alpha time="645" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="mark" src="mark.png">
+        <SourcesAnimation loop="false" initPause="true">
+            <Source time="0" src="written-000.png" x="0" y="0" />
+            <Source time="24" src="written-024.png" x="0" y="0" />
+            <Source time="48" src="written-048.png" x="0" y="0" />
+            <Source time="72" src="written-072.png" x="0" y="0" />
+            <Source time="96" src="written-096.png" x="0" y="0" />
+            <Source time="120" src="written-120.png" x="0" y="0" />
+            <Source time="144" src="written-144.png" x="0" y="0" />
+            <Source time="168" src="written-168.png" x="0" y="0" />
+            <Source time="192" src="written-192.png" x="0" y="0" />
+            <Source time="216" src="written-216.png" x="0" y="0" />
+            <Source time="240" src="written-240.png" x="0" y="0" />
+            <Source time="264" src="written-264.png" x="0" y="0" />
+            <Source time="288" src="written-288.png" x="0" y="0" />
+            <Source time="312" src="written-312.png" x="0" y="0" />
+            <Source time="336" src="written-336.png" x="0" y="0" />
+            <Source time="360" src="written-360.png" x="0" y="0" />
+            <Source time="384" src="written-384.png" x="0" y="0" />
+            <Source time="408" src="written-408.png" x="0" y="0" />
+            <Source time="432" src="written-432.png" x="0" y="0" />
+            <Source time="456" src="written-456.png" x="0" y="0" />
+            <Source time="480" src="written-480.png" x="0" y="0" />
+            <Source time="504" src="written-504.png" x="0" y="0" />
+            <Source time="528" src="written-528.png" x="0" y="0" />
+            <Source time="552" src="written-552.png" x="0" y="0" />
+            <Source time="645" src="written-552.png" x="0" y="0" />
+        </SourcesAnimation>
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="255" />
+            <Alpha time="569" a="255" />
+            <Alpha time="570" a="0" />
+            <Alpha time="645" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="finished" src="mark.png">
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="569" a="0" />
+            <Alpha time="570" a="255" />
+            <Alpha time="645" a="255" />
+        </AlphaAnimation>
+    </Image>
+</Icon>

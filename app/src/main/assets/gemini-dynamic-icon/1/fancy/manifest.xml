@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Icon version="1" frameRate="60" width="365" height="365" screenWidth="1080" resDensity="480">
+    <ExternalCommands>
+        <Trigger action="init,present,back_home_cancel">
+            <AnimationCommand target="effect" command="play(620,620)" />
+            <AnimationCommand target="mark" command="play(620,620)" />
+        </Trigger>
+        <Trigger action="back_home_start">
+            <AnimationCommand target="effect" command="play(0,0)" />
+            <AnimationCommand target="mark" command="play(0,0)" />
+        </Trigger>
+        <Trigger action="back_home_finish">
+            <AnimationCommand target="effect" command="play" />
+            <AnimationCommand target="mark" command="play" />
+        </Trigger>
+    </ExternalCommands>
+    <Image name="effect" src="effect.png" pivotX="182.0" pivotY="182.0">
+        <ScaleAnimation loop="false" initPause="true">
+            <Item time="0" value="0.7" />
+            <Item time="110" value="0.77" />
+            <Item time="320" value="1.05" />
+            <Item time="620" value="1.18" />
+        </ScaleAnimation>
+        <AlphaAnimation loop="false" initPause="true">
+            <Alpha time="0" a="0" />
+            <Alpha time="90" a="0" />
+            <Alpha time="235" a="235" />
+            <Alpha time="365" a="190" />
+            <Alpha time="570" a="0" />
+            <Alpha time="620" a="0" />
+        </AlphaAnimation>
+    </Image>
+    <Image name="mark" src="mark.png" pivotX="182.0" pivotY="182.0">
+        <RotationAnimation loop="false" initPause="true">
+            <Item time="0" value="-24" />
+            <Item time="105" value="-19" />
+            <Item time="230" value="4" />
+            <Item time="350" value="9" />
+            <Item time="490" value="0" />
+            <Item time="620" value="0" />
+        </RotationAnimation>
+        <ScaleAnimation loop="false" initPause="true">
+            <Item time="0" value="0.69" />
+            <Item time="100" value="0.73" />
+            <Item time="290" value="1.12" />
+            <Item time="460" value="1" />
+            <Item time="620" value="1" />
+        </ScaleAnimation>
+    </Image>
+</Icon>
